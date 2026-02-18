@@ -387,7 +387,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -1069,6 +1069,7 @@ GameObject:
   - component: {fileID: 553048835}
   - component: {fileID: 553048834}
   - component: {fileID: 553048838}
+  - component: {fileID: 553048839}
   m_Layer: 0
   m_Name: Jugador
   m_TagString: Jugador
@@ -1241,6 +1242,25 @@ CapsuleCollider2D:
   m_Offset: {x: -0.002948761, y: -0.036859155}
   m_Size: {x: 0.2107687, y: 0.26679444}
   m_Direction: 0
+--- !u!114 &553048839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 553048833}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 416994945a2ab144f8c760ae9d3a100a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  velocidad: 3
+  fuerzaSalto: 5
+  layerSuelo:
+    serializedVersion: 2
+    m_Bits: 8
+  compruebaSuelo: {fileID: 25653156}
+  audioSource: {fileID: 961742846}
 --- !u!1 &569318506
 GameObject:
   m_ObjectHideFlags: 0
@@ -1993,7 +2013,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -2265,7 +2285,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -2510,6 +2530,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1505468044}
   - component: {fileID: 1505468043}
+  - component: {fileID: 1505468045}
   m_Layer: 0
   m_Name: SueloMuerte
   m_TagString: SueloMuerte
@@ -2587,6 +2608,52 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &1505468045
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1505468042}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
 --- !u!1 &1522896823
 GameObject:
   m_ObjectHideFlags: 0
@@ -2616,6 +2683,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7548f1354f921f14589561459100d0d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  TextoZanahorias: {fileID: 411313832}
+  TextoVidas: {fileID: 544053246}
+  vidasIniciales: 2
 --- !u!4 &1522896825
 Transform:
   m_ObjectHideFlags: 0
@@ -11886,7 +11956,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -12144,7 +12214,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
