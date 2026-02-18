@@ -9,6 +9,7 @@ TagManager:
   - Estrella
   - Zanahoria
   - Enemigo
+  - Jugador
   layers:
   - Default
   - TransparentFX
